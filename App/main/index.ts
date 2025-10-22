@@ -92,7 +92,7 @@ async function createWindow(): Promise<void> {
         const next = (await import('next')).default;
 
         const appDir = app.isPackaged
-            ? path.join(process.resourcesPath, 'app.asar.unpacked')
+            ? path.join(process.resourcesPath, '.next', 'standalone')
             : path.dirname(__dirname);
 
         console.log('Next.js app directory:', appDir);

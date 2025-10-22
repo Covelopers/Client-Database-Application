@@ -85,11 +85,11 @@
       "node_modules/**/*"
     ],
     "asarUnpack": [
-      ".next/**/*",
+      ".next/standalone/**",
+      ".next/static/**",
       "node_modules/.prisma/**/*",
       "node_modules/@prisma/client/**/*",
       "node_modules/better-sqlite3/**/*",
-      "node_modules/next/**/*",
       "prisma/**/*"
     ],
     "directories": {
